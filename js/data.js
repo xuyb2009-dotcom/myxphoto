@@ -56,23 +56,27 @@ const heroCodes = [
 // 作品列表（来自 D:/工作区/个人摄影作品 的真实素材）
 // "全部作品"按 uploadDate 降序展示；同日按 code 降序（编号越大越新）
 const works = [
-  // ---------- 人像 ----------
-  { code: 'MYX-001', uploadDate: '2026-11-12', id: 'p1', category: 'portrait', title: '秋日笑靥', year: '2025', meta: '秋日写真', src: 'images/portrait/portrait-01.webp' },
-  { code: 'MYX-002', uploadDate: '2026-11-12', id: 'p2', category: 'portrait', title: '林间回望', year: '2025', meta: '秋日写真', src: 'images/portrait/portrait-02.webp' },
-  { code: 'MYX-003', uploadDate: '2026-11-12', id: 'p3', category: 'portrait', title: '仰望秋空', year: '2025', meta: '秋日写真', src: 'images/portrait/portrait-03.webp' },
-  { code: 'MYX-004', uploadDate: '2026-11-15', id: 'p4', category: 'portrait', title: '深嗅秋香', year: '2025', meta: '秋日写真', src: 'images/portrait/portrait-04.webp' },
-  { code: 'MYX-005', uploadDate: '2026-11-15', id: 'p5', category: 'portrait', title: '秋色欢颜', year: '2025', meta: '秋日写真', src: 'images/portrait/portrait-05.webp' },
-  { code: 'MYX-006', uploadDate: '2026-11-18', id: 'p6', category: 'portrait', title: '闭眼听秋', year: '2025', meta: '秋日写真', src: 'images/portrait/portrait-06.webp' },
-  { code: 'MYX-007', uploadDate: '2026-11-18', id: 'p7', category: 'portrait', title: '一叶知秋', year: '2025', meta: '秋日写真', src: 'images/portrait/portrait-07.webp' },
-
-  // ---------- 风光 ----------
-  { code: 'MYX-008', uploadDate: '2026-11-12', id: 'l1', category: 'landscape', title: '霜叶红', year: '2025', meta: '秋色 · 自然光影', src: 'images/landscape/landscape-01.webp' },
-  { code: 'MYX-009', uploadDate: '2026-11-12', id: 'l2', category: 'landscape', title: '枫影斑驳', year: '2025', meta: '秋色 · 自然光影', src: 'images/landscape/landscape-02.webp' },
-  { code: 'MYX-010', uploadDate: '2026-11-15', id: 'l3', category: 'landscape', title: '秋色朦胧', year: '2025', meta: '秋色 · 自然光影', src: 'images/landscape/landscape-03.webp' },
-  { code: 'MYX-011', uploadDate: '2026-11-15', id: 'l4', category: 'landscape', title: '粉叶如霞', year: '2025', meta: '秋色 · 自然光影', src: 'images/landscape/landscape-04.webp' },
-  { code: 'MYX-012', uploadDate: '2026-11-18', id: 'l5', category: 'landscape', title: '深红印象', year: '2025', meta: '秋色 · 自然光影', src: 'images/landscape/landscape-05.webp' },
-  { code: 'MYX-013', uploadDate: '2026-11-18', id: 'l6', category: 'landscape', title: '枫红点点', year: '2025', meta: '秋色 · 自然光影', src: 'images/landscape/landscape-06.webp' },
+  { code: 'MYX-001', uploadDate: '2026-11-12', id: 'p1', category: 'portrait', title: '秋日笑靥', year: '2025', meta: '秋日写真', src: 'images/portrait/portrait-01.webp' }
+  { code: 'MYX-002', uploadDate: '2026-11-12', id: 'p2', category: 'portrait', title: '林间回望', year: '2025', meta: '秋日写真', src: 'images/portrait/portrait-02.webp' }
+  { code: 'MYX-003', uploadDate: '2026-11-12', id: 'p3', category: 'portrait', title: '仰望秋空', year: '2025', meta: '秋日写真', src: 'images/portrait/portrait-03.webp' }
+  { code: 'MYX-004', uploadDate: '2026-11-15', id: 'p4', category: 'portrait', title: '深嗅秋香', year: '2025', meta: '秋日写真', src: 'images/portrait/portrait-04.webp' }
+  { code: 'MYX-005', uploadDate: '2026-11-15', id: 'p5', category: 'portrait', title: '秋色欢颜', year: '2025', meta: '秋日写真', src: 'images/portrait/portrait-05.webp' }
+  { code: 'MYX-006', uploadDate: '2026-11-18', id: 'p6', category: 'portrait', title: '闭眼听秋', year: '2025', meta: '秋日写真', src: 'images/portrait/portrait-06.webp' }
+  { code: 'MYX-007', uploadDate: '2026-11-18', id: 'p7', category: 'portrait', title: '一叶知秋', year: '2025', meta: '秋日写真', src: 'images/portrait/portrait-07.webp' }
+  { code: 'MYX-015', uploadDate: '2026-12-12', id: 'p8', category: 'portrait', title: 'DSC_9132', year: '2025', meta: '人像写真', src: 'images/portrait/portrait-08.webp' }
+  { code: 'MYX-016', uploadDate: '2026-12-12', id: 'p9', category: 'portrait', title: 'DSC_9256', year: '2025', meta: '人像写真', src: 'images/portrait/portrait-09.webp' }
+  { code: 'MYX-017', uploadDate: '2026-12-12', id: 'p10', category: 'portrait', title: 'DSC_9416', year: '2025', meta: '人像写真', src: 'images/portrait/portrait-10.webp' }
+  { code: 'MYX-018', uploadDate: '2026-12-12', id: 'p11', category: 'portrait', title: 'DSC_9482', year: '2025', meta: '人像写真', src: 'images/portrait/portrait-11.webp' }
+  { code: 'MYX-008', uploadDate: '2026-11-12', id: 'l1', category: 'landscape', title: '霜叶红', year: '2025', meta: '秋色 · 自然光影', src: 'images/landscape/landscape-01.webp' }
+  { code: 'MYX-009', uploadDate: '2026-11-12', id: 'l2', category: 'landscape', title: '枫影斑驳', year: '2025', meta: '秋色 · 自然光影', src: 'images/landscape/landscape-02.webp' }
+  { code: 'MYX-010', uploadDate: '2026-11-15', id: 'l3', category: 'landscape', title: '秋色朦胧', year: '2025', meta: '秋色 · 自然光影', src: 'images/landscape/landscape-03.webp' }
+  { code: 'MYX-011', uploadDate: '2026-11-15', id: 'l4', category: 'landscape', title: '粉叶如霞', year: '2025', meta: '秋色 · 自然光影', src: 'images/landscape/landscape-04.webp' }
+  { code: 'MYX-012', uploadDate: '2026-11-18', id: 'l5', category: 'landscape', title: '深红印象', year: '2025', meta: '秋色 · 自然光影', src: 'images/landscape/landscape-05.webp' }
+  { code: 'MYX-013', uploadDate: '2026-11-18', id: 'l6', category: 'landscape', title: '枫红点点', year: '2025', meta: '秋色 · 自然光影', src: 'images/landscape/landscape-06.webp' }
   { code: 'MYX-014', uploadDate: '2026-11-18', id: 'l7', category: 'landscape', title: '叶落无声', year: '2025', meta: '秋色 · 自然光影', src: 'images/landscape/landscape-07.webp' }
+  { code: 'MYX-019', uploadDate: '2026-12-12', id: 'l8', category: 'landscape', title: 'DSC_9376', year: '2025', meta: '自然光影', src: 'images/landscape/landscape-08.webp' }
+  { code: 'MYX-020', uploadDate: '2026-12-12', id: 'l9', category: 'landscape', title: 'DSC_9390', year: '2025', meta: '自然光影', src: 'images/landscape/landscape-09.webp' }
+  { code: 'MYX-021', uploadDate: '2026-12-12', id: 'l10', category: 'landscape', title: 'DSC_9396', year: '2025', meta: '自然光影', src: 'images/landscape/landscape-10.webp' }
 ];
 
 // 分类定义（顺序即筛选栏显示顺序）
